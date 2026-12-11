@@ -1,0 +1,8 @@
+{
+  "name": "z-flip-redirect",
+  "version": "1.0.0",
+  "description": "Static site redirect to https://zaidapp.ai.studio for Render",
+  "scripts": {
+    "build": "mkdir -p dist && cp -r public/* dist/"
+  }
+}
